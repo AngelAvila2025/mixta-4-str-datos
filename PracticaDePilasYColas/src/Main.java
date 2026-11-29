@@ -79,15 +79,4 @@ public class Main {
         System.out.println("Sigue el trabajo " + impresion.peek());
         System.out.println();
     }
-
-    static void ejercicio6() {
-        System.out.println("=== Ejercicio 6 ===");
-        System.out.println("Deshacer en Word (Ctrl+Z): pila, porque lo ultimo que hiciste es lo primero que se deshace.");
-        System.out.println("La fila de las tortillas: cola, porque atienden primero al que llego primero.");
-        System.out.println("La impresora del laboratorio: cola, porque imprime los trabajos en el orden en que se mandaron.");
-        System.out.println("El boton atras del navegador: pila, porque regresa primero a la ultima pagina visitada.");
-        System.out.println("Una pila de platos: pila, porque se usa primero el ultimo plato que se puso arriba.");
-        System.out.println("Clientes esperando respuesta en un chat de ventas: cola, porque se responde primero al que escribio primero.");
-        System.out.println();
-    }
 }
