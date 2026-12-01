@@ -21,7 +21,7 @@ public class Pila {
 
     public int pop() {
         int valor = datos[tope];
-        tope -= 1;
+        tope = tope - 1;
         return valor;
     }
 
