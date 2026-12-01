@@ -21,7 +21,7 @@ public class PilaString {
 
     public String pop() {
         String valor = datos[tope];
-        tope -= 1;
+        tope = tope - 1;
         return valor;
     }
 
