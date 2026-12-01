@@ -21,7 +21,7 @@ public class PilaChar {
 
     public char pop() {
         char valor = datos[tope];
-        tope -= 1;
+        tope = tope - 1;
         return valor;
     }
 
