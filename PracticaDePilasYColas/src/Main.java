@@ -47,9 +47,9 @@ public class Main {
         PilaString pila = new PilaString();
 
         // Visitas 3 paginas
-        pila.push("Inicio");
-        pila.push("Google");
-        pila.push("YouTube");
+        pila.push("Inicio"); //0
+        pila.push("Google"); // 1
+        pila.push("YouTube"); //2 
 
         // Primer "atras"
         System.out.println("Salio " + pila.pop());
@@ -64,9 +64,9 @@ public class Main {
         Cola cola = new Cola();
 
         // Llegan 3 personas con los turnos 101, 102 y 103,
-        cola.enqueque("101");
-        cola.enqueque("102");
-        cola.enqueque("103");
+        cola.enqueque("101"); //0
+        cola.enqueque("102"); // 1
+        cola.enqueque("103"); // 2 
 
         // Atienden al primero
         System.out.println("Se atendio el " + cola.dequeue());
@@ -83,13 +83,13 @@ public class Main {
         Cola cola = new Cola();
 
         // Se mandan 3 trabajos a imprimir
-        cola.enqueque("11");
-        cola.enqueque("12");
-        cola.enqueque("13");
+        cola.enqueque("11");// 0
+        cola.enqueque("12");// 1
+        cola.enqueque("13");// 2
 
         // La impresora imprime 2
-        System.out.println("Imprimiendo " + cola.dequeue());
-        System.out.println("Imprimiendo " + cola.dequeue());
+        System.out.println("Imprimiendo " + cola.dequeue()); // 0
+        System.out.println("Imprimiendo " + cola.dequeue()); // 1
 
         // Cual sigue
         System.out.println("Sigue el " + cola.getfirst());
