@@ -65,11 +65,13 @@ public class ListaSimple {
         return false;
     }
 
-    public int mayor() {
-        if (this.head == null) {
-            throw new IllegalStateException("No se puede obtener el mayor de una lista vacia.");
-        }
 
+    //FUNCIONA COMO BUBLEE SORT  SOLO QUE ESTE SOLO BUSCA Y ACTUALIZA DEPENDIENDO EL VECINO
+public int mayor() {
+    if (this.head == null) {
+        System.out.println("Error: La lista esta vacia.");
+        return 0;
+    } else {
         int mayor = this.head.data;
         Node aux = this.head.next;
 
@@ -82,4 +84,5 @@ public class ListaSimple {
 
         return mayor;
     }
+}
 }
