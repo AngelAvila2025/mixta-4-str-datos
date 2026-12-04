@@ -19,15 +19,15 @@ public class Main {
 
     static void ejercicio1() {
         Pila pila = new Pila();
-        pila.push(1);
-        pila.push(2);
-        pila.push(3);
-        pila.push(4);
+        pila.push(1); // 0
+        pila.push(2); // 1
+        pila.push(3); // 2
+        pila.push(4); // 3
 
-    System.out.print(pila.pop() + " ");
-    System.out.print(pila.pop() + " ");
-    System.out.print(pila.pop() + " ");
-    System.out.print(pila.pop() + " ");
+    System.out.print(pila.pop() + " "); //3
+    System.out.print(pila.pop() + " "); // 2
+    System.out.print(pila.pop() + " "); // 1
+    System.out.print(pila.pop() + " "); // 0
        
         System.out.println();
     }
@@ -35,17 +35,17 @@ public class Main {
    static void ejercicio2() {
     PilaChar pila = new PilaChar();
 
-    pila.push('J');
-    pila.push('A');
-    pila.push('V');
-    pila.push('A');
+    pila.push('J'); // 0
+    pila.push('A'); // 1
+    pila.push('V'); // 2
+    pila.push('A'); // 3
 
     String resultado = "";
 
-    resultado += pila.pop();
-    resultado += pila.pop();
-    resultado += pila.pop();
-    resultado += pila.pop();
+    resultado += pila.pop(); // 3 // A
+    resultado += pila.pop(); // 2 // V
+    resultado += pila.pop(); // 1 // A
+    resultado += pila.pop(); // 0 // J
 
     System.out.println(resultado);
 }
@@ -76,14 +76,14 @@ public class Main {
         cola.enqueque("103"); // 2 
 
         // Atienden al primero
-        System.out.println("Se atendio el " + cola.dequeue());
+        System.out.println("Se atendio el " + cola.dequeue()); // 0
 
         // Llega otro 104
-        cola.enqueque("104");
+        cola.enqueque("104"); // 3
 
         // Quien sigue y quien es el ultimo formado
-        System.out.println("Sigue el " + cola.getfirst());
-        System.out.println("el ultimo formado es el " + cola.peek());
+        System.out.println("Sigue el " + cola.getfirst()); // 1
+        System.out.println("el ultimo formado es el " + cola.peek()); // 104
     }
 
     static void ejercicio5() {
