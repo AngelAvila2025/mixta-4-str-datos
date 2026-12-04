@@ -23,25 +23,32 @@ public class Main {
         pila.push(2);
         pila.push(3);
         pila.push(4);
-        while (!pila.isEmpty()) {
-            System.out.print(pila.pop() + " ");
-        }
+
+    System.out.print(pila.pop() + " ");
+    System.out.print(pila.pop() + " ");
+    System.out.print(pila.pop() + " ");
+    System.out.print(pila.pop() + " ");
+       
         System.out.println();
     }
 
-    static void ejercicio2() {
-        PilaChar pila = new PilaChar();
-        pila.push('J');
-        pila.push('A');
-        pila.push('V');
-        pila.push('A');
+   static void ejercicio2() {
+    PilaChar pila = new PilaChar();
 
-        String resultado = "";
-        while (!pila.isEmpty()) {
-            resultado += pila.pop();
-        }
-        System.out.println(resultado);
-    }
+    pila.push('J');
+    pila.push('A');
+    pila.push('V');
+    pila.push('A');
+
+    String resultado = "";
+
+    resultado += pila.pop();
+    resultado += pila.pop();
+    resultado += pila.pop();
+    resultado += pila.pop();
+
+    System.out.println(resultado);
+}
 
     static void ejercicio3() {
         PilaString pila = new PilaString();
