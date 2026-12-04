@@ -21,15 +21,8 @@ public class PilaString {
 
     public String pop() {
         String valor = datos[tope];
-        tope = tope - 1;
+        tope -= 1;
         return valor;
     }
 
-    public boolean isEmpty() {
-        return tope == -1;
-    }
-
-    public boolean isFull() {
-        return tope == 4;
-    }
 }
