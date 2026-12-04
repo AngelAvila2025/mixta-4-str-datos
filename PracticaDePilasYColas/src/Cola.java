@@ -30,8 +30,6 @@ public class Cola {
     }
 
 
-
-
     public String getfirst(){
         return datos[inicio];
     }
@@ -43,20 +41,5 @@ public class Cola {
         inicio = inicio + 1;
         return valor;
     }
-
-
-
-    public boolean isEmpty(){
-        return  fin< inicio;   
-    }
-
-
-
-    
-    public boolean isFull(){
-        return fin==4;
-    }
-
-
 
 }
